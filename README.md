@@ -17,4 +17,4 @@ Team project (9 members) at Karpagam Institutions, Coimbatore. An electric two-w
 
 ## Project Report
 
-[Download the full project report (PDF)](project-report.pdf)
+[Download the full project report (PDF)](https://github.com/24eea59-hub/Electric-two-wheeler-development/raw/main/project-report.pdf)
